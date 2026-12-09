@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Yam Collazo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="mi-proyecto-dl.css"></head>
+<body>
+    
+  <!-- 1. NAVBAR -->
+
+  <nav class="navbar navbar-expand-lg bg-dark sticky-top" data-bs-theme="dark">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand" href="#"><img src="Img/logo-header.png" alt="Dark Lilith - Productos artesanales" class="logo-nav"></a>      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">Catálogo</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="Catalogo.html#velas">Velas</a></li>
+              <li><a class="dropdown-item" href="Catalogo.html#deco">Deco</a></li>
+              <li><a class="dropdown-item" href="Catalogo.html#packs">Packs</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="#otros-servicios">Reventa</a></li>
+          <li class="nav-item"><a class="nav-link" href="#Blog">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="#eventos">Eventos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#ubicaciones">Visitá y Retirá</a></li>
+          <li class="nav-item"><a class="nav-link" href="#footer">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+
+
+  <!-- 2. ANUNCIO CON SCROLL INFINITO -->
+
+  <div class="marquee">
+  <div class="marquee-contenido">
+    <span>20% de descuento en tu primer pedido!!    ✧ </span>
+    <span>20% de descuento en tu primer pedido!!    ✧ </span>
+    <span>20% de descuento en tu primer pedido!!    ✧ </span>
+    <span>20% de descuento en tu primer pedido!!    ✧ </span>
+
+    <!-- Misma serie otra vez (es la copia que hace que el loop no se corte) -->
+    <span>20% de descuento en tu primer pedido!!    ✧ </span>
+    <span>20% de descuento en tu primer pedido!!    ✧ </span>
+    <span>20% de descuento en tu primer pedido!!    ✧ </span>
+    <span>20% de descuento en tu primer pedido!!    ✧ </span>
+  </div>
+</div>
+
+
+
+  <!-- 3. BANNER -->
+
+<div id="banner" class="carousel slide" data-bs-ride="carousel">
+
+  <!-- Puntitos indicadores -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#banner" data-bs-slide-to="0" class="active" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#banner" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#banner" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+
+  <!-- Slides -->
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <picture>
+        <source media="(max-width: 768px)" srcset="Img/banner1.1-mobile.jpg">
+        <img src="Img/banner1.1.jpg" class="d-block w-100" alt="Objetos para encender la oscuridad. Piezas artesanales para quienes encuentran belleza en lo extraño, lo simbólico y lo oscuro.">
+      </picture>
+    </div>
+
+    <div class="carousel-item">
+      <picture>
+        <source media="(max-width: 768px)" srcset="Img/banner2.2-mobile.jpg">
+        <img src="Img/banner2.2.jpg" class="d-block w-100" alt="TUS PEDIDOS MÁS CERCA. 3 Puntos de retiro en Montevideo y envíos a todo el país.">
+      </picture>
+    </div>
+
+    <div class="carousel-item">
+      <picture>
+        <source media="(max-width: 768px)" srcset="Img/banner3.3-mobile.jpg">
+        <img src="Img/banner3.3.jpg" class="d-block w-100" alt="HECHAS A MANO, UNA A UNA. Cada pieza tiene su propio proceso, desde la creación hasta el último detalle.">
+      </picture>
+    </div>
+
+  </div>
+
+  <!-- Flechas -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#banner" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+    <span class="visually-hidden">Anterior</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#banner" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+    <span class="visually-hidden">Siguiente</span>
+  </button>
+</div>
+
+
+
+
+  <!-- 4.PRESENTACIÓN DE MARCA -->
+
+
+    <div class="container presentacion-marca py-5" id="otros-servicios">
+      <div class="row align-items-center g-4">
+
+        <div class="col-12 col-md-6 text-center propuesta-valor">
+          <h2 class="mb-0">Descubrí todas las piezas<br>
+                          que están esperando por vos</h2>
+        </div>
+
+        <div class="col-12 col-md-6 text-center propuesta-valor">
+          <h3 class="mb-0">Veganas · Ecofriendly<br>
+                          Artesanales · Hechas con magia y amor</h3>
+        </div>
+
+      </div>
+    </div>
+
+
+
+
+
+  <!-- 5.CARDS SOUVENIRS Y REVENTA -->
+
+<div class="container my-2">
+  <div class="row g-3">
+
+    <div class="col-12 col-md-6">
+      <div class="card card-degradado h-100" id="info-reventa">
+          <div class="row g-0 h-100">
+          <div class="col-4">
+            <img src="Img/reventa.jpg" class="img-fluid rounded-start h-100 object-fit-cover" alt="foto-souvenirs">
+          </div>
+          <div class="col-8">
+            <div class="card-body">
+              <p class="card-text">Catálogo especial para</p>
+              <h5 class="card-title">Reventa (por mayor)</h5>
+              <a href="mailto:darklilithvelas@gmail.com?subject=Catalogo%20para%20reventa&body=Hola!%20Quisiera%20pedir%20el%20catalogo%20para%20revender." class="btn btn-dark">Consultar</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="col-12 col-md-6">
+      <div class="card card-degradado h-100" id="info-mayorista">
+        <div class="row g-0 h-100">
+          <div class="col-4">
+            <img src="Img/souvenirs.jpg" class="img-fluid rounded-start h-100 object-fit-cover" alt="foto-souvenirs">
+          </div>
+          <div class="col-8">
+            <div class="card-body">
+              <p class="card-text">Presupuesto para</p>
+              <h5 class="card-title">Souvenirs</h5>
+              <a href="mailto:darklilithvelas@gmail.com?subject=Presupuesto%20para%20souvenirs&body=Hola!%20Quisiera%20consultar%20por%20souvenirs." class="btn btn-dark">Consultar</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+</div>
+
+
+  
+      <!-- Linea divisoria con degradado-->
+  <hr class="divisor-degradado">
+  
+
+
+  <!-- 6.CATEGORIAS -->
+
+
+<section class="categorias py-5">
+  <div class="container">
+
+    <!-- Encabezado: título + botón -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h1 class="categorias-titulo mb-0">Catálogo</h1>
+      <a href="Catalogo.html" class="btn btn-sm btn-violeta">Ver Todo</a>
+    </div>
+
+    <!-- Cards -->
+    <div class="row g-4">
+
+      <div class="col-12 col-md-4">
+        <div class="card card-categoria">
+          <img src="Img/velas-moon.jpg" class="card-img-top" alt="Velas artesanales">
+          <div class="card-body d-flex justify-content-between align-items-center px-0">
+            <h5 class="card-title mb-0">
+                 <a href="Catalogo.html" target="_blank" rel="noopener" class="stretched-link text-white text-decoration-none">Velas</a>
+            </h5>
+            <a href="#" class="flecha">⮕</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <div class="card card-categoria">
+          <img src="Img/bandeja-noctis.jpg" class="card-img-top" alt="Objetos decorativos">
+          <div class="card-body d-flex justify-content-between align-items-center px-0">
+            <h5 class="card-title mb-0">
+                 <a href="Catalogo.html#deco" target="_blank" rel="noopener" class="stretched-link text-white text-decoration-none">Deco</a>
+            </h5>
+            <a href="#" class="flecha">⮕</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <div class="card card-categoria">
+          <img src="Img/Cat_crew.jpg" class="card-img-top" alt="Packs de velas">
+          <div class="card-body d-flex justify-content-between align-items-center px-0">
+            <h5 class="card-title mb-0">
+                 <a href="Catalogo.html#packs" target="_blank" rel="noopener" class="stretched-link text-white text-decoration-none">Packs</a>
+            </h5>
+            <a href="#" class="flecha">⮕</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+  <!-- 7. BLOG: NOTICIAS, RITUALES & ESOTERISMO -->
+
+      <!-- Linea divisoria con degradado-->
+  <hr class="divisor-degradado">
+  
+
+<section class="container py-5" id="Blog">
+  <div class="presentacion-marca ">
+
+    <!-- Encabezado: título + descripción-->
+
+    <div class="container presentacion-marca">
+      <div class="row align-items-center g-4">
+
+        <div class="text-center">
+          <h1 class="categorias-titulo mb-0">Blog de<br>Noticias, Rituales & Esoterismo</h1>
+        </div>
+
+        <div class="text-center propuesta-valor">
+          <p class="mb-0">Rituales, astrología, simbolismos y conocimientos del mundo esotérico. Exploramos fechas, ciclos y fenómenos para entender qué hay detrás de ellos y descubrir nuevas formas de conectar con tu propia práctica.</p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+      <!-- Cards con los artículos-->
+<div class="container my-4">
+  <div class="row g-3">
+
+    <div class="col-12 col-md-6">
+      <div class="card card-degradado h-100">
+        <h5 class="card-header">8/8 - Lions Gate</h5>
+        <div class="card-body">
+          <h5 class="card-title">El portal energético más poderoso del año</h5>
+          <p class="card-text">Si estabas esperando "el momento justo" para manifestar, es ahora...</p>
+          <a href="#" class="btn btn-dark">Leer Más</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6">
+      <div class="card card-degradado h-100">
+        <h5 class="card-header">Mercurio Retro</h5>
+        <div class="card-body">
+          <h5 class="card-title">No es caos, no entres en pánico, vos tranqui.</h5>
+          <p class="card-text">Es una oportunidad para escuchar lo que tu energía viene pidiendo hace rato...</p>
+          <a href="#" class="btn btn-dark">Leer Más</a>
+        </div>
+      </div>
+    </div>
+
+          <!-- Botón de Ver Más-->
+
+<div class="d-grid gap-2">
+  <button class="btn btn-violeta" type="button">Ver más artículos ⮕</button>
+</div>
+
+
+  </div>
+</div>
+
+  
+      <!-- Linea divisoria con degradado-->
+  <hr class="divisor-degradado">
+  
+
+</section>
+
+
+
+
+
+<!-- 8. EVENTOS -->
+
+<section class="eventos py-5" id="eventos">
+  <div class="container">
+
+    <!-- Próximo evento -->
+
+    <h2 class="categorias-titulo mb-4">Próximo evento</h2>
+
+    <div class="card card-degradado mb-4 overflow-hidden">
+  <div class="row g-0 align-items-center">
+    <div class="col-12 col-md-3">
+      <img src="Img/feria_il_tempo.jpg" class="img-evento-destacado" alt="Feria de Emprendimientos Il Tempo">
+    </div>
+    <div class="col-12 col-md-9">
+      <div class="card-body py-3 px-4">
+        <p class="mb-1 small">12 de diciembre · 16 hs</p>
+        <h5 class="card-title mb-1">Feria de Emprendimientos</h5>
+        <p class="card-text small mb-2">Il Tempo (Av. Gonzalo Ramírez 2121)</p>
+        <a href="https://www.instagram.com/iltempo.encuentro/" class="btn btn-dark btn-sm">Más info</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <!-- Eventos anteriores -->
+    <h2 class="categorias-titulo mb-4">Eventos anteriores</h2>
+
+    <!-- Los que se ven siempre -->
+    <div class="row g-3">
+
+      <div class="col-6 col-md-4">
+        <div class="card card-evento-pasado h-100">
+          <img src="Img/evento-marcha-2026.jpg" class="card-img-top" alt="Evento anterior 1">
+          <div class="card-body">
+            <p class="mb-1 small">24 y 25 de setiembre</p>
+            <h5 class="card-title mb-0">Marcha de la Diversidad 2026</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4">
+        <div class="card card-evento-pasado h-100">
+          <img src="Img/Feria-gender.jpg" class="card-img-top" alt="Evento anterior 2">
+          <div class="card-body">
+            <p class="mb-1 small">5 de setiembre</p>
+            <h5 class="card-title mb-0">Feria Gender #4</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4">
+        <div class="card card-evento-pasado h-100">
+          <img src="Img/festival-solsticio.jpg" class="card-img-top" alt="Evento anterior 3">
+          <div class="card-body">
+            <p class="mb-1 small">06 de junio</p>
+            <h5 class="card-title mb-0">Festival del Solsticio</h5>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Los que se despliegan -->
+    <div class="collapse" id="masEventos">
+      <div class="row g-3 mt-0">
+
+        <div class="col-6 col-md-4">
+          <div class="card card-evento-pasado h-100">
+            <img src="Img/feria-kuir.jpg" class="card-img-top" alt="Evento anterior 4">
+            <div class="card-body">
+              <p class="mb-1 small">12 de setiembre</p>
+              <h5 class="card-title mb-0">Feria Kuir</h5>
+            </div>
+          </div>
+        </div>
+
+        <!-- más eventos acá -->
+
+      </div>
+    </div>
+
+    <!-- Botón que abre y cierra -->
+    <div class="text-center mt-4">
+      <button class="btn btn-violeta" type="button" data-bs-toggle="collapse" data-bs-target="#masEventos" aria-expanded="false" aria-controls="masEventos">
+        Ver más eventos anteriores
+      </button>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+<!-- 9. VISITÁ Y RETIRÁ -->
+
+<section class="visita py-5" id="ubicaciones">
+  <div class="container">
+
+    <h2 class="categorias-titulo text-center mb-2">Visitá y retirá</h2>
+    <p class="text-center nota-pickup mb-5">Pasá por nuestros showrooms o retirá tu pedido en cualquiera de estos puntos.</p>
+
+    <!-- SHOWROOMS (también son pick up) -->
+    <div class="row g-4">
+
+      <!-- Centro -->
+      <div class="col-12 col-lg-6">
+        <div class="card card-lugar h-100">
+          <div class="row g-0 h-100">
+            <div class="col-12 col-sm-5">
+              <div class="mapa-lugar">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3272.1383758621228!2d-56.195298725129135!3d-34.90297677336295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x959f802d8ed53dd9%3A0xde5e695a3c73dd8d!2sParaguay%201506%2C%2011100%20Montevideo%2C%20Departamento%20de%20Montevideo!5e0!3m2!1ses!2suy!4v1796052280849!5m2!1ses!2suy"
+                        allowfullscreen="" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        title="Mapa showroom Bastet Rescate"></iframe>
+              </div>
+            </div>
+            <div class="col-12 col-sm-7">
+              <div class="card-body">
+                <div class="d-flex gap-2 mb-2">
+                  <span class="etiqueta etiqueta-showroom">Showroom</span>
+                  <span class="etiqueta etiqueta-pickup">Pick up</span>
+                </div>
+                <h5 class="card-title"><i class="bi bi-geo-alt"></i> Centro</h5>
+                <p class="mb-1"><strong>Bastet Rescate</strong></p>
+                <p class="mb-1 small">Paraguay 1506 esq. Av. Uruguay</p>
+                <p class="small">Sáb. y Dom. 13 a 18 hs</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=Paraguay+1506+Montevideo"
+                   target="_blank" rel="noopener" class="btn btn-violeta btn-sm">Cómo llegar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ciudad Vieja -->
+      <div class="col-12 col-lg-6">
+        <div class="card card-lugar h-100">
+          <div class="row g-0 h-100">
+            <div class="col-12 col-sm-5">
+              <div class="mapa-lugar">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3271.8942889800423!2d-56.21211102512877!3d-34.909102273688724!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x959f7f24a4060b87%3A0x70547182e6d8f38c!2sRE-V%C3%81%20Moda%20Circular!5e0!3m2!1ses!2suy!4v1796053252448!5m2!1ses!2suy"
+                        allowfullscreen="" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        title="Mapa showroom Re Va"></iframe>
+              </div>
+            </div>
+            <div class="col-12 col-sm-7">
+              <div class="card-body">
+                <div class="d-flex gap-2 mb-2">
+                  <span class="etiqueta etiqueta-showroom">Showroom</span>
+                  <span class="etiqueta etiqueta-pickup">Pick up</span>
+                </div>
+                <h5 class="card-title"><i class="bi bi-geo-alt"></i> Ciudad Vieja</h5>
+                <p class="mb-1"><strong>Re Va</strong></p>
+                <p class="mb-1 small">Peatonal Sarandí 254 esq. Peatonal Pérez Castellano</p>
+                <p class="small">Lun. a Vie. 10 a 17 hs | Sáb. 10 a 15 hs</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=Peatonal+Sarandi+254+Montevideo"
+                   target="_blank" rel="noopener" class="btn btn-violeta btn-sm">Cómo llegar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Aclaración + PICK UP -->
+    <p class="text-center small nota-pickup mt-5 mb-4">
+      Los showrooms también son puntos de retiro. Además, retirá tu pedido en:
+    </p>
+
+    <div class="row g-4">
+
+      <!-- Centro: Kiosco Guillermo -->
+      <div class="col-12 col-lg-6">
+        <div class="card card-lugar h-100">
+          <div class="row g-0 h-100">
+            <div class="col-12 col-sm-5">
+              <div class="mapa-lugar">
+                <iframe src="https://www.google.com/maps?q=San+Jos%C3%A9+1146,+Montevideo&amp;z=16&amp;output=embed"
+                        allowfullscreen="" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        title="Mapa pick up Kiosco Guillermo"></iframe>
+              </div>
+            </div>
+            <div class="col-12 col-sm-7">
+              <div class="card-body">
+                <div class="d-flex gap-2 mb-2">
+                  <span class="etiqueta etiqueta-pickup">Pick up</span>
+                </div>
+                <h5 class="card-title"><i class="bi bi-geo-alt"></i> Centro</h5>
+                <p class="mb-1"><strong>Kiosco Guillermo</strong></p>
+                <p class="mb-1 small">San José (frente al 1146)</p>
+                <p class="small">Lun. a Vie. 10 a 17:30 hs</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=San+Jose+1146+Montevideo"
+                   target="_blank" rel="noopener" class="btn btn-violeta btn-sm">Cómo llegar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cordón Sur: Taller (se muestra la zona, no un punto exacto) -->
+      <div class="col-12 col-lg-6">
+        <div class="card card-lugar h-100">
+          <div class="row g-0 h-100">
+            <div class="col-12 col-sm-5">
+              <div class="mapa-lugar">
+                <iframe src="https://www.google.com/maps?q=Cord%C3%B3n+Sur,+Montevideo&amp;z=15&amp;output=embed"
+                        allowfullscreen="" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        title="Mapa de la zona de pick up en Cordón Sur"></iframe>
+              </div>
+            </div>
+            <div class="col-12 col-sm-7">
+              <div class="card-body">
+                <div class="d-flex gap-2 mb-2">
+                  <span class="etiqueta etiqueta-pickup">Pick up</span>
+                </div>
+                <h5 class="card-title"><i class="bi bi-geo-alt"></i> Cordón Sur</h5>
+                <p class="mb-1"><strong>Taller</strong></p>
+                <p class="small">Coordinar agenda y dirección exacta</p>
+                <a href="https://ig.me/m/dark_lilith_velas"
+                   target="_blank" rel="noopener" class="btn btn-violeta btn-sm">Coordinar por Instagram</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<!-- Fin. FOOTER -->
+
+<footer class="footer py-5" id="footer">
+  <div class="container text-center">
+
+    <!-- Logo y frase -->
+    <img src="Img/logo-header.png" alt="Dark Lilith" class="logo-footer mb-3">
+    <p class="footer-frase mx-auto">Piezas artesanales para quienes encuentran belleza en lo extraño, lo simbólico y lo oscuro.</p>
+
+    <!-- Iconos de contacto -->
+    <div class="footer-redes d-flex justify-content-center gap-4 my-4">
+  <a href="https://www.instagram.com/dark_lilith_velas/" target="_blank" rel="noopener" aria-label="Instagram">
+    <i class="bi bi-instagram"></i>
+  </a>
+  <a href="https://www.tiktok.com/@TU_USUARIO" target="_blank" rel="noopener" aria-label="TikTok">
+    <i class="bi bi-tiktok"></i>
+  </a>
+  <!--
+  <a href="#" aria-label="WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+  -->
+  <a href="mailto:darklilithvelas@gmail.com" aria-label="Enviar un mail">
+    <i class="bi bi-envelope"></i>
+  </a>
+</div>
+
+    <hr class="footer-linea my-4">
+
+    <p class="small mb-0">© 2026 Dark Lilith. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
+
+
+
+
+
