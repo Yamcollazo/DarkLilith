@@ -289,8 +289,50 @@ h2.velas .deco .packs {
     margin-top: 20px;
 }
 
+
+
+
+/* ------------- -------------------- --------------- */
+/* ------------- PAGINA DE BLOG: --------------- */
+
+
+.card-articulo {
+    background: transparent;
+    border: 1px solid #7859B5;
+    color: #fff;
+    overflow: hidden;
+    scroll-margin-top: 90px;          
+}
+
+.img-articulo {
+    width: 100%;
+    height: 100%;
+    min-height: 200px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+}
+
+.etiqueta-tema { color: #7859B5; border-color: #7859B5; }
+
+.texto-articulo {
+    padding: 8px 24px 24px;
+    border-top: 1px solid rgba(120, 89, 181, 0.4);
+}
+.texto-articulo h6 {
+    color: #7859B5;
+    margin-top: 16px;
+}
+.texto-articulo p { line-height: 1.7; }
+
+/* El botón cambia de texto según esté cerrado o abierto */
+.btn-leer.collapsed .txt-cerrar { display: none; }
+.btn-leer:not(.collapsed) .txt-abrir { display: none; }
+
 /* ------------- -------------------- --------------- */
 /* ------------- -------------------- --------------- */
+
+
 
 
 

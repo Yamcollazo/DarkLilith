@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Dark Lilith</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="mi-proyecto-dl.css">
+</head>
+<body>
+    
+  <!-- 1. NAVBAR -->
+
+  <nav class="navbar navbar-expand-lg bg-dark sticky-top" data-bs-theme="dark">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand" href="index.html"><img src="Img/logo-header.png" alt="Dark Lilith - Productos artesanales" class="logo-nav"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">Catálogo</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#velas">Velas</a></li>
+              <li><a class="dropdown-item" href="#deco">Deco</a></li>
+              <li><a class="dropdown-item" href="#packs">Packs</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="index.html#otros-servicios">Reventa</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#Blog">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#eventos">Eventos</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#ubicaciones">Visitá y Retirá</a></li>
+          <li class="nav-item"><a class="nav-link" href="#footer">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+
+
+
+  <<header class="container pt-5">
+  <h1 class="titulo-pagina text-center">Blog</h1>
+  <h4 class="text-center nota-pickup mb-0">Noticias, Rituales & Esoterismo</h4>
+</header>
+
+<main class="container py-5">
+  <div id="listaBlog" class="d-flex flex-column gap-4">
+
+    <!-- ARTÍCULO 1 -->
+    <article class="card card-articulo" id="articulo-LionsGate">
+      <div class="row g-0">
+        <div class="col-12 col-md-4">
+          <img src="Img/blog-lions-gate.jpg" class="img-articulo" alt="Portal 8/8 Lions Gate">
+        </div>
+        <div class="col-12 col-md-8">
+          <div class="card-body">
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+              <span class="etiqueta etiqueta-tema">Astrología</span>
+              <span class="etiqueta etiqueta-tema">Ritual</span> 
+
+              <span class="small text-secondary">8 de agosto · 3 min de lectura</span>
+            </div>
+            <h2 class="h4 card-title">8/8 – Lions Gate: el portal energético más poderoso del año</h2>
+            <p class="card-text">Si estabas esperando "el momento justo" para manifestar, es ahora...</p>
+            <button class="btn btn-violeta btn-sm btn-leer collapsed" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#texto-1"
+                    aria-expanded="false" aria-controls="texto-1">
+              <span class="txt-abrir">Leer completo</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Artículo completo (se despliega) -->
+      <div class="collapse" id="texto-1" data-bs-parent="#listaBlog">
+        <div class="texto-articulo">
+
+          <h6>¿Qué es el Lions Gate?</h6>
+
+          <p>El 8 de agosto, el Sol en Leo se alinea con Sirio (la estrella más brillante del cielo).
+         Es como si se abriera una puerta cósmica que te empuja a manifestar con más fuerza.</p>
+          <h6>Qué puedo manifestar?</h6>
+
+          <p>✓ Abundancia <br>
+           ✓ Prosperidad <br>
+           ✓ Claridad mental y dirección <br>
+           ✓ Amor propio y amor recíproco <br>
+           ✓ Confianza en vos misma y tu poder personal <br>
+           ✓ Conexión con tu intuición <br>
+           ✓ Nuevos comienzos <br>
+           ✓ Reconocimiento <br>
+           <br>
+           Si venías con algo en mente… este es EL momento de plantarlo.</p>
+
+           <h6>Ritual simple para hacer hoy</h6>
+
+          <p>✧ Prendé una vela. Podes poner musica suave.<br>
+          ✧ Pensá con intención lo que querés atraer.<br>
+          ✧ Visualizate ahí, viviéndolo.<br>
+          ✧ Agradecé.<br>
+          ✧ Eso es todo. No hay magia más fuerte que la que se hace con intención.</p>
+
+          <button class="btn btn-outline-light btn-sm btn-cerrar" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#texto-1">Cerrar</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- ARTÍCULO 2 -->
+    <article class="card card-articulo" id="articulo-MercurioRetro">
+      <div class="row g-0">
+        <div class="col-12 col-md-4">
+          <img src="Img/blog-mercurio-retro.jpg" class="img-articulo" alt="Título del artículo 2">
+        </div>
+        <div class="col-12 col-md-8">
+          <div class="card-body">
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+              <span class="etiqueta etiqueta-tema">Astrología</span>
+              <span class="etiqueta etiqueta-tema">Ritual</span> 
+              <span class="small text-secondary">18 de julio – 11 de agosto · 2 min de lectura</span>
+            </div>
+            <h2 class="h4 card-title">Mercurio Retro</h2>
+            <p class="card-text">No es caos, no entres en pánico, vos tranqui. <br>
+            Qué es, qué NO es, y cómo proteger tu energía sin enroscarte (Bonus: Ritual) </p>
+            <button class="btn btn-violeta btn-sm btn-leer collapsed" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#texto-2"
+                    aria-expanded="false" aria-controls="texto-2">
+              <span class="txt-abrir">Leer completo</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="collapse" id="texto-2" data-bs-parent="#listaBlog">
+        <div class="texto-articulo">
+          <h6>¿Qué es?</h6>
+          <p>Es un fenómeno astrológico donde Mercurio aparenta moverse hacia atrás.
+            <br>
+            En astrología, se asocia a enredos con la comunicación, la mente, los viajes, lo digital.
+            <br>
+            ✧ Spoiler: no es para asustarse, pero sí para estar más atentis.</p>
+
+
+          <h6>¿Qué NO es?</h6>
+          <p>✖︎ No es una maldición <br>
+            ✖︎ No todo va a salir mal <br>
+            ✖︎ No tenés que frenar tu vida <br>
+            <br>
+            ✓ Solo te invita a repensar. <br>
+            ✓ A hacer pausa. A revisar.  <br>
+            ✓ A escucharte.</p>
+
+
+          <h6>Formas de proteger tu energía:</h6>
+          <p>✧ Encendé una vela con intención <br>
+            ✧ Bajá el ruido (soltá el celu un poco) <br>
+            ✧ Escribí lo que sentís <br>
+            ✧ Revisá antes de mandar ese mensaje <br>
+            ✧ Poné límites <br>
+            ✧ Escuchate en serio</p>
+
+
+          <h6>Bonus: Ritual con vela</h6>
+          <p>La VENUS bloody canaliza poder de lo femenino y la transmutación. <br>
+            Ideal para este tránsito:  <br>
+            Encendela mientras escribís tus pensamientos, cerrás ciclos o meditás <br>
+            El rojo que brota simboliza lo que ya no podés retener.</p>
+
+
+          <button class="btn btn-outline-light btn-sm btn-cerrar" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#texto-2">Cerrar</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- ARTÍCULO 3 -->
+    <article class="card card-articulo" id="articulo-LunaRoja">
+      <div class="row g-0">
+        <div class="col-12 col-md-4">
+          <img src="Img/blog-luna-roja.jpg" class="img-articulo" alt="Título del artículo 3">
+        </div>
+        <div class="col-12 col-md-8">
+          <div class="card-body">
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+              <span class="etiqueta etiqueta-tema">Simbolismo</span>
+              <span class="etiqueta etiqueta-tema">Ritual</span> 
+              <span class="small text-secondary">7 de Setiembre · 1 min de lectura</span>
+            </div>
+            <h2 class="h4 card-title">Luna de Sangre</h2>
+            <p class="card-text">Eclipse lunar Total en Piscis</p>
+            <button class="btn btn-violeta btn-sm btn-leer collapsed" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#texto-3"
+                    aria-expanded="false" aria-controls="texto-3">
+              <span class="txt-abrir">Leer completo</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="collapse" id="texto-3" data-bs-parent="#listaBlog">
+        <div class="texto-articulo">
+          
+          <h6>¿Qué está pasando?</h6>
+          <p>Cuando la Tierra se mete entre el Sol y la Luna, su luz se “apaga”. <br>
+            Astrológicamente, es como un sacudón: la vida nos muestra lo que ya no da para más y nos empuja a cerrar ciclos.</p>
+
+          <p>Este viene con la energía pisciana, re emocional e intuitiva. <br>
+          Es un momento para mirar adentro, sanar cosas viejas,  dejar que se vayan y abrirte a lo nuevo que quiere florecer.</p>
+
+
+          <h6>Ritual fácil para el eclipse</h6>
+          <p>✓ Armá un espacio tranquilo. <br>
+             ✓ Encendé una vela blanca o de miel para claridad y limpieza. <br>
+             ✓ Si querés algo más simbólico, podés usar una vela de mis fantasmas (para acompañar lo que muere) o de lápidas (para cerrar y despedir). <br>
+             ✓ Escribí en un papel lo que querés soltar y quémalo con cuidado.</p> 
+
+
+          <h6>La intención!</h6>
+          <p><b>Este eclipse es ideal para:</b> <br>
+            ✧ Liberar cargas. <br>
+            ✧ Sanar lo que duele. <br> 
+            ✧ Reavivar tu intuición y conexión espiritual.</p>
+
+
+          <button class="btn btn-outline-light btn-sm btn-cerrar" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#texto-3">Cerrar</button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</main>
+
+
+<!-- Al cerrar con el botón del final, vuelve al inicio de esa card -->
+<script>
+  document.querySelectorAll(".btn-cerrar").forEach(function (boton) {
+    boton.addEventListener("click", function () {
+      boton.closest(".card-articulo").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+</script>
+
+
+
+
+
+
+<!-- Fin. FOOTER -->
+
+<footer class="footer py-5" id="footer">
+  <div class="container text-center">
+
+    <!-- Logo y frase -->
+    <img src="Img/logo-header.png" alt="Dark Lilith" class="logo-footer mb-3">
+    <p class="footer-frase mx-auto">Piezas artesanales para quienes encuentran belleza en lo extraño, lo simbólico y lo oscuro.</p>
+
+    <!-- Iconos de contacto -->
+    <div class="footer-redes d-flex justify-content-center gap-4 my-4">
+  <a href="https://www.instagram.com/dark_lilith_velas/" target="_blank" rel="noopener" aria-label="Instagram">
+    <i class="bi bi-instagram"></i>
+  </a>
+  <a href="https://www.tiktok.com/@TU_USUARIO" target="_blank" rel="noopener" aria-label="TikTok">
+    <i class="bi bi-tiktok"></i>
+  </a>
+  <!--
+  <a href="#" aria-label="WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+  -->
+  <a href="mailto:darklilithvelas@gmail.com" aria-label="Enviar un mail">
+    <i class="bi bi-envelope"></i>
+  </a>
+</div>
+
+    <hr class="footer-linea my-4">
+
+    <p class="small mb-0">© 2026 Dark Lilith. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
+
+
+
+
