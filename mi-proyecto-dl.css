@@ -17,15 +17,14 @@ body {
 
 
 .navbar[data-bs-theme="dark"] {
-    --bs-navbar-color: #7859B5;          /* color normal de los links */
-    --bs-navbar-hover-color: #2F8472;    /* color al pasar el mouse */
-    --bs-navbar-active-color: #2F8472;   /* color del link de la página actual */
+    --bs-navbar-color: #7859B5;
+    --bs-navbar-hover-color: #2F8472;
 
-    box-shadow: 0 2px 20px rgba(120, 89, 181, 1);  /* sombra violeta */
+    box-shadow: 0 2px 20px rgba(120, 89, 181, 1);  /* borde tipo iluminado o "sombreado" violeta */
 }
 
 .logo-nav {
-    height: 50px;      /* controla el alto del navbar */
+    height: 40px;
     width: auto;
 }
 
@@ -33,7 +32,7 @@ body {
 
 .marquee {
     background: #7859B5;
-    color: #fff;
+    color: #ffffff;
     overflow: hidden;
     white-space: nowrap;
     padding: 4px 0;
@@ -60,7 +59,7 @@ body {
 
 
 .carousel-item {
-    aspect-ratio: 1920 / 480;
+    aspect-ratio: 1920 / 480; /* de este tamaño hay que hacer las imagenes que use para banner */
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -73,8 +72,8 @@ body {
     justify-content: center;
     align-items: flex-start;
     padding: 0 80px;
-    color: #fff;
-    background: linear-gradient(90deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0) 60%);
+   /* color: #ffffff;*/
+   /* background: linear-gradient(90deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0) 60%); */
 }
 
 
@@ -91,12 +90,15 @@ body {
 
 .card-degradado {
     background-image: linear-gradient(135deg, #7859B5, #2F8472);
-    color: #fff;                 /* texto blanco para que se lea sobre el degradado */
+    color: #ffffff;
+}
+
+.otros-servicios {
+    scroll-margin-top: 90px;          
 }
 
 
-
-/* ------------- 6. CATEGORIAS --------------- */
+/* ------------- 6. CATALOGO (CATEGORIAS) --------------- */
 
 .categorias {
     background: #000;
@@ -108,18 +110,18 @@ body {
 
 .btn-violeta {
     background: #7859B5;
-    color: #fff;
+    color: #ffffff;
     border: none;
 }
 .btn-violeta:hover {
     background: #2F8472;
-    color: #fff;
+    color: #ffffff;
 }
 
 .card-categoria {
     background: transparent;
     border: none;
-    color: #fff;
+    color: #ffffff;
 }
 
 .card-categoria .card-img-top {
@@ -131,67 +133,73 @@ body {
 /* Flechita */
 .flecha {
     color: #7859B5;
-    border: 1px solid #7859B5;
+    border: 1px solid #7859B5; border-radius: 100px;
     padding: 0 8px;
     text-decoration: none;
     transition: 0.2s;
 }
 .flecha:hover {
-    background: #7859B5;
-    color: #fff;
+/*    background: #7859B5;
+    color: #ffffff; */
+}        /*no esta funcionando, chequear*/
+
+/* ------------- 7. BLOG: NOTICIAS, RITUALES & ESOTERISMO --------------- */
+
+/* para acá reciclé codigo de otras secciones/*
+
+
+/* ------------- 8. EVENTOS --------------- */
+
+.evento {
+        scroll-margin-top: 90px;          
 }
 
-
-
-
-
-/* ------------- EVENTOS --------------- */
 
 /* Foto del próximo evento */
 .img-evento-destacado {
     width: 100%;
     height: 100%;
-    min-height: 0;
-    aspect-ratio: 1 / 1;
+    aspect-ratio: 16 / 9.5;   
     object-fit: cover;
     display: block;
 }
 
 /* Cards de eventos anteriores */
 .card-evento-pasado {
-    background: #111;
+    background: #111111;
     border: 1px solid #7859B5;
-    color: #fff;
+    color: #ffffff;
     overflow: hidden;
 }
 
 .card-evento-pasado .card-img-top {
     aspect-ratio: 4 / 3;
     object-fit: cover;
-    filter: grayscale(60%);          /* se ven más apagadas que el próximo evento */
+    filter: grayscale(60%); /* se ven más desaturadas que el próximo evento */
     transition: filter 0.3s;
 }
 
 .card-evento-pasado:hover .card-img-top {
-    filter: grayscale(0);            /* recuperan el color al pasar el mouse */
+    filter: grayscale(0); 
+    /* recuperan el color al pasar el mouse */
 }
 
 
 
 
-/* ------------- VISITÁ Y RETIRÁ --------------- */
+/* ------------- 9. VISITÁ Y RETIRÁ --------------- */
 
 .card-lugar {
     background: transparent;
     border: 1px solid #7859B5;
-    color: #fff;
+    color: #ffffff;
     overflow: hidden;
 }
 
 .card-lugar .card-title { color: #7859B5; }
-.card-lugar .bi-geo-alt { color: #2F8472; margin-right: 4px; }
+.card-lugar .bi-geo-alt { color: #2F8472; }
 
-/* Mapa chico: llena su columna */
+/* Mapa  */
 .mapa-lugar {
     height: 100%;
     min-height: 200px;
@@ -203,7 +211,7 @@ body {
     display: block;
 }
 
-/* Etiquetas:son las que indican cual es showroom y cual pickup */
+/* Etiquetas: son las que indican cual es showroom y cual pickup */
 .etiqueta {
     display: inline-block;
     font-size: 0.65rem;
@@ -218,15 +226,14 @@ body {
 .etiqueta-showroom { color: #7859B5; border-color: #7859B5; }
 .etiqueta-pickup   { color: #2F8472; border-color: #2F8472; }
 
-.nota-pickup { color: #bbb; }
+.nota-pickup { color: #ffffff; }
 
 
 /* ------------- Fin. FOOTER --------------- */
 
 .footer {
-    background: #000;
-    color: #fff;
-    box-shadow: 0 -2px 20px rgba(120, 89, 181, 1);
+    color: #ffffff;
+    box-shadow: 0 -2px 20px rgba(120, 89, 181, 1); /*(la luz violeta / sombreado)*/
 }
 
 .logo-footer {
@@ -236,22 +243,21 @@ body {
 
 .footer-frase {
     max-width: 480px;      
-    font-size: 0.95rem;
+    font-size: 1 rem;
 }
 
 .footer-redes a {
-    font-size: 1.6rem;
-    color: #7859B5;
+    font-size:  3rem;
     transition: 0.2s;
 }
 
 .footer-redes a:hover {
     color: #2F8472;
-    transform: translateY(-2px);
+    transform: translateY(-5px);
 }
 
 .footer a {
-    color: #fff;
+    color: #ffffff;
     text-decoration: none;
     transition: 0.2s;
 }
@@ -270,20 +276,22 @@ body {
 /* ------------- -------------------- --------------- */
 /* ------------- PAGINA DE CATÁLOGO: --------------- */
 
-.titulo-seccion {
-    color: #7859B5;
-    font-size: clamp(1.6rem, 4vw, 2.2rem);
-    border-bottom: 1px solid #7859B5;   /* línea que separa cada sección */
-    padding-bottom: 8px;
-    padding-top: 28px;
-}
-
 .titulo-pagina {
     color: #7859B5;
     font-size: clamp(2.5rem, 7vw, 4rem);
 }
 
-/* para que el navbar fijo no tape el subtítulo al llegar desde el menú */
+
+.titulo-seccion {
+    color: #7859B5;
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+    border-bottom: 1px solid #7859B5;   /* línea que subraya el titulo de cada sección */
+    padding-bottom: 8px;
+    padding-top: 28px;
+}
+
+
+/* para que el navbar fijo no tape el subtitulo al llegar desde el menú */
 h2.velas .deco .packs {
     scroll-margin-top: 90px;
     margin-top: 20px;
@@ -299,7 +307,7 @@ h2.velas .deco .packs {
 .card-articulo {
     background: transparent;
     border: 1px solid #7859B5;
-    color: #fff;
+    color: #ffffff;
     overflow: hidden;
     scroll-margin-top: 90px;          
 }
@@ -348,6 +356,6 @@ h2.velas .deco .packs {
 
     .marquee-contenido { animation-duration: 15s; }
     .img-evento-destacado {
-        aspect-ratio: 16 / 9;  /* en celular, una franja baja en vez de una foto alta */
+        aspect-ratio: 16 / 9;  /* en celular, la descripcion para a estas abajo de la foto */
     }
 }
